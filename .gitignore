@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+overnight_runs/
+logs/*
+!logs/.gitkeep
+geometry/*_mesh*.msh
+validation/*_mesh.json
+*.cas.h5
+*.dat.h5
+*.msh.h5
+*.zip
+*.partial

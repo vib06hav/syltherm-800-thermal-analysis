@@ -1,0 +1,20 @@
+{
+  "units": "mm",
+  "end_cap_thickness_mm": 2,
+  "copper": {
+    "entity": [
+      3,
+      3
+    ],
+    "volume_mm3": 115773.19120645856
+  },
+  "oil": {
+    "entity": [
+      3,
+      2
+    ],
+    "volume_mm3": 147817.2130548962
+  },
+  "external_area_mm2": 66299.72492499508,
+  "interface_area_mm2": 49498.59902268786
+}

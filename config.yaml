@@ -1,0 +1,26 @@
+geometry:
+  source: serpentine_tube_ID12_wall2.step
+  expected_inner_diameter_m: 0.012
+  expected_outer_diameter_m: 0.016
+thermal:
+  initial_temperature_K: 673.15
+  ambient_temperature_K: 303.15
+  radiation_temperature_K: 303.15
+  duration_s: 36000
+  output_interval_s: 300
+  heating_W_m2: 0
+  emissivity_assumption: 0.8
+  emissivity_sensitivity: [0.6, 0.9]
+  ambient_pressure_Pa: 101325
+execution:
+  min_free_disk_GB: 10
+  processor_count: 2
+  fluent_release: '2026 R1'
+reference_pilot:
+  duration_s: 600
+  oil_reference_density_kg_m3: 547
+  initial_temperature_K: 673.15
+  ambient_temperature_K: 303.15
+  emissivity: 0.8
+  internal_motion: false
+  mesh: debug

@@ -1,0 +1,61 @@
+{
+  "model": "fixed-density conduction-only; no internal buoyancy, not pressure-safe",
+  "criteria": {
+    "mean_temperature_K": 1.0,
+    "sampled_overshoot_K": 0.1,
+    "energy_relative": 0.02,
+    "mass_relative": 0.0001
+  },
+  "refined_mesh": {
+    "nodes": 97744,
+    "cells": 456556,
+    "min_sicn": 0.20895531248209673,
+    "p01_sicn": 0.5870363241876575,
+    "oil_cells": 241607,
+    "copper_cells": 214949
+  },
+  "reference_screen": {
+    "heat_loss_J": 167789.38776205492,
+    "enthalpy_drop_J": 166932.3210252368,
+    "energy_relative_error": 0.005107991323226819,
+    "oil_overshoot_K": 7.202714084542094e-05
+  },
+  "optimized_screen": {
+    "heat_loss_J": 167695.27933618648,
+    "enthalpy_drop_J": 166887.1042916572,
+    "energy_relative_error": 0.004819307065341414,
+    "oil_overshoot_K": 0.00038892438226412196
+  },
+  "mesh_difference_K": {
+    "oil-mean": 0.12866626760001054,
+    "copper-mean": 0.04364561901468278
+  },
+  "dt2_screen": {
+    "heat_loss_J": 168322.9600570549,
+    "enthalpy_drop_J": 166859.78998289962,
+    "energy_relative_error": 0.008692635120362276,
+    "oil_overshoot_K": 0.0
+  },
+  "time_step_difference_K": {
+    "oil-mean": 0.30531347980729606,
+    "copper-mean": 0.2793367915402314
+  },
+  "h5_screen": {
+    "heat_loss_J": 167622.69345352746,
+    "enthalpy_drop_J": 166904.82422937825,
+    "energy_relative_error": 0.004282649379740671,
+    "oil_overshoot_K": 0.004983587227684438
+  },
+  "convection_cadence_difference_K": {
+    "oil-mean": 0.054713903683762055,
+    "copper-mean": 0.05308668220601476
+  },
+  "verification_passed": true,
+  "production_screen": {
+    "heat_loss_J": 214385.7417179739,
+    "enthalpy_drop_J": 213252.74887217497,
+    "energy_relative_error": 0.005284833015105038,
+    "oil_overshoot_K": 7.202714084542094e-05
+  },
+  "limitations": "Conduction-only; internal buoyancy and sealed-tube pressure are not modeled. The 2 s step and 10 s convection cadence were compared only over the initial 600 s."
+}

@@ -1,0 +1,9 @@
+{
+  "initial_oil_C": 400.0000000000023,
+  "final_oil_C": 30.00000000014171,
+  "temperature_drop_K": 369.99999999986056,
+  "initial_sensible_energy_relative_to_ambient_J": 213252.7489169066,
+  "remaining_fraction": null,
+  "remaining_fraction_raw_estimate": 2.0975873564482958e-10,
+  "remaining_fraction_note": "Below 1e-8: effectively zero at reporting resolution"
+}
