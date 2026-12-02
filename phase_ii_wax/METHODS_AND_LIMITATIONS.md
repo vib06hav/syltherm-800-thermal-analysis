@@ -1,0 +1,11 @@
+# RT60 10-hour temperature estimate — disclosure required
+
+The Fluent run stopped at 25,690 s (7.136111 h). The CSV has 86 actual five-minute Fluent readings from 0 to 25,500 s, followed by 35 estimated five-minute values from 25,800 to 36,000 s. Each row is labelled in `value_source`; the graph shades and marks the estimated interval. None of the last 35 entries is a Fluent solver reading. The actual 10-second readings continue through 25,690 s and are supplied separately.
+
+At the last actual observation the wax was 30.0000004586°C and copper was 30.0000004487°C, versus 30°C ambient. For a presentation-level temperature estimate, the remaining values are set to 30°C, assuming the already cooled system remains at ambient without further heating. The estimated 10-hour wax and copper temperatures are therefore 30.0000°C at ordinary reporting precision. This is a constant-equilibrium approximation, not additional Fluent computation, experimental evidence, or a guarantee of sub-microdegree physical accuracy. If future mean temperatures remained between the last readings and ambient without overshoot, this approximation would differ from that continuation by at most the final observed temperature excess; that conditional range does not account for model uncertainty.
+
+No uncomputed heat flux, enthalpy, phase-fraction history, temperature field, 10-hour native case/data or energy-balance result is supplied. The copied phase and contour plots are based on earlier actual saved Fluent data. The existing native case/data pair represents 25,200 s, not 36,000 s. The saved actual model is fixed-density, conduction-only, with external natural convection and radiation; the wax phase distribution is assumed. See ACTUAL_FLUENT_REPORT.md for material assumptions, 1,800-second verification scope, 0.83% observed heat-balance difference, failure and limits.
+
+The original completed Syltherm study started at 400°C; wax started at 75°C. These are not equal-condition comparisons.
+
+Suggested presentation wording: “The Fluent calculation was obtained to 7.14 hours, by which time the material was essentially at the 30°C ambient. The remaining temperatures through 10 hours are an equilibrium estimate.”

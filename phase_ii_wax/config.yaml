@@ -1,0 +1,15 @@
+initial_temperature_K: 348.15
+ambient_temperature_K: 303.15
+duration_s: 36000
+output_interval_s: 300
+emissivity: 0.8
+execution:
+  processor_count: 2
+rt60:
+  liquid_density_kg_m3: 770
+  specific_heat_J_kgK: 2000
+  conductivity_W_mK: 0.2
+  solidus_C: 55
+  liquidus_C: 61
+  storage_53_68_J_kg: 160000
+  edge_width_K: 0.001

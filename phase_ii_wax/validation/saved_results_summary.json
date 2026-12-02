@@ -1,0 +1,36 @@
+{
+  "run_status": "INCOMPLETE: actual observations stop at 25690 s; no 10-hour result",
+  "record_count_10s": 2570,
+  "record_count_300s": 86,
+  "last_observed_s": 25690,
+  "last_300s_s": 25500,
+  "native_checkpoint_s": 25200,
+  "initial_wax_C": 75.00000000000193,
+  "last_wax_C": 30.000000458624527,
+  "last_copper_C": 30.000000448735136,
+  "initial_material_sensible_J": 10176.09160459013,
+  "initial_material_latent_J": 14698.798984407966,
+  "initial_copper_J": 18084.562510581618,
+  "raw_last_material_energy_J": -0.01756611325254198,
+  "raw_last_system_energy_J": -0.14354969262421946,
+  "energy_balance": {
+    "energy_error_fraction": 0.008303139247845384,
+    "heat_loss_J": 43319.28268552705,
+    "enthalpy_drop_J": 42959.59664927234,
+    "max_phase_enthalpy_difference_J_kg": 0.1562765283160843,
+    "mesh_quality": null
+  },
+  "threshold_first_report_s": {
+    "60": 420,
+    "55": 1080,
+    "50": 1350,
+    "40": 1910,
+    "31": 4210
+  },
+  "derived_liquid_fraction_threshold_first_report_s": {
+    "0.99": 280,
+    "0.5": 710,
+    "0.01": 1290,
+    "0": 1350
+  }
+}

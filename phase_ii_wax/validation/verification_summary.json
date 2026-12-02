@@ -1,0 +1,110 @@
+{
+  "status": "partial; production stopped at 25690 s",
+  "verification_window_s": 1800,
+  "criteria": {
+    "temperature_difference_K": 1,
+    "phase_fraction_difference": 0.05,
+    "energy_relative": 0.02,
+    "mass_relative": 0.0001,
+    "overshoot_K": 0.1
+  },
+  "rt60_numerical_checks": {
+    "refined_screen": {
+      "energy_error_fraction": 0.008476088484531893,
+      "heat_loss_J": 36373.93242247148,
+      "enthalpy_drop_J": 36065.62375272823,
+      "max_phase_enthalpy_difference_J_kg": 0.15627652406692505,
+      "mesh_quality": [
+        {
+          "quality-min": [
+            0.1281622362518213,
+            ""
+          ]
+        },
+        {
+          "skew-max": [
+            0.8743244539369666,
+            ""
+          ]
+        }
+      ]
+    },
+    "optimized_screen": {
+      "energy_error_fraction": 0.008411439191571606,
+      "heat_loss_J": 36355.049702239994,
+      "enthalpy_drop_J": 36049.25141236304,
+      "max_phase_enthalpy_difference_J_kg": 0.15627654100535437,
+      "mesh_quality": [
+        {
+          "quality-min": [
+            0.07301050276310872,
+            ""
+          ]
+        },
+        {
+          "skew-max": [
+            0.8582962501504391,
+            ""
+          ]
+        }
+      ]
+    },
+    "time_screen": {
+      "energy_error_fraction": 0.0043882620911547,
+      "heat_loss_J": 36250.438016971486,
+      "enthalpy_drop_J": 36091.36159403386,
+      "max_phase_enthalpy_difference_J_kg": 0.15627652723924257,
+      "mesh_quality": [
+        {
+          "quality-min": [
+            0.1281622362518213,
+            ""
+          ]
+        },
+        {
+          "skew-max": [
+            0.8743244539369666,
+            ""
+          ]
+        }
+      ]
+    },
+    "convection_screen": {
+      "energy_error_fraction": 0.008273527965174656,
+      "heat_loss_J": 36362.970069235744,
+      "enthalpy_drop_J": 36062.12001947111,
+      "max_phase_enthalpy_difference_J_kg": 0.15627652677358128,
+      "mesh_quality": [
+        {
+          "quality-min": [
+            0.1281622362518213,
+            ""
+          ]
+        },
+        {
+          "skew-max": [
+            0.8743244539369666,
+            ""
+          ]
+        }
+      ]
+    },
+    "optimized_difference": {
+      "oil-mean": 0.026280381262665742,
+      "copper-mean": 0.018624519643481108,
+      "liquid_fraction": 0.0009890867839348894
+    },
+    "time_difference": {
+      "oil-mean": 0.16563209831701897,
+      "copper-mean": 0.051835907422798755,
+      "liquid_fraction": 0.0011659027830159957
+    },
+    "convection_difference": {
+      "oil-mean": 0.009702071234698906,
+      "copper-mean": 0.006391944743597833,
+      "liquid_fraction": 0.00021009086138523703
+    }
+  },
+  "verification_passed": true,
+  "production_completed": false
+}

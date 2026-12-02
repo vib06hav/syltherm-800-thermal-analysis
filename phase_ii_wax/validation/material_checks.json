@@ -1,0 +1,7 @@
+{
+  "integrated_53_to_68_C_J_per_kg": 159999.99999999945,
+  "derived_latent_J_per_kg": 130000,
+  "array_vs_scalar_max_absolute_error": 2.9976021664879227e-15,
+  "two_cell_volume_weighted_fraction": 0.75,
+  "fraction_of_volume_mean_temperature_incorrect": 0.833277787035492
+}

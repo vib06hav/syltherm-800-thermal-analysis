@@ -1,5 +1,7 @@
 # Syltherm 800 thermal energy retention
 
+> **RT60 wax update:** [View the partial wax results and labelled ten-hour temperature estimate](phase_ii_wax/README.md). The Fluent wax run stopped at 7.14 h; the final 35 five-minute values are estimates, and the 75°C wax case is not an equal-condition comparison with the 400°C Syltherm case.
+
 A ten-hour ANSYS Fluent study of cooling in a sealed serpentine copper tube. This repository contains the model inputs, automation, material data, numerical checks and results for a **fixed-density, conduction-only transient thermal reference**. External heat loss is represented by natural convection and thermal radiation.
 
 **[Download the verified faculty submission, including the native Fluent case and data](https://github.com/vib06hav/syltherm-800-thermal-analysis/releases/download/v1.0.0/faculty_submission.zip)** · [Technical report](TECHNICAL_REPORT.md) · [121 temperature readings](data/faculty_temperature_121.csv) · [Verification audit](validation/overnight_run_audit.md)
